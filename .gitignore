@@ -1,0 +1,12 @@
+.lake/
+*.olean
+*.ilean
+*.ir
+*.c
+*.o
+*.a
+*.so
+*.dylib
+*.tmp
+*.log
+

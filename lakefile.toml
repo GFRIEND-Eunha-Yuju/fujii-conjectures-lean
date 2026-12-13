@@ -1,0 +1,93 @@
+name = "fujii"
+version = "0.1.0"
+defaultTargets = ["Fujii"]
+
+# Proof builds benefit from running independent modules concurrently.
+# Each Lean subprocess elaborates on a single worker.
+moreLeanArgs = ["-j1"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Architect"
+
+[[lean_lib]]
+name = "Bernoulli"
+globs = ["Bernoulli.+"]
+
+[[lean_lib]]
+name = "Enclosure"
+
+[[lean_lib]]
+name = "Fast"
+globs = ["Fast.+"]
+
+[[lean_lib]]
+name = "Fujii"
+
+[[lean_lib]]
+name = "HardyBatch"
+globs = ["HardyBatch.+"]
+
+[[lean_lib]]
+name = "HardyFirstZero"
+globs = ["HardyFirstZero.+"]
+
+[[lean_lib]]
+name = "HardyTenZeros"
+globs = ["HardyTenZeros.+"]
+
+[[lean_lib]]
+name = "IntroProgress"
+globs = ["IntroProgress.+"]
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+globs = ["PrimeNumberTheoremAnd.+"]
+
+[[lean_lib]]
+name = "PrimeRouteReview"
+globs = ["PrimeRouteReview.+"]
+
+[[lean_lib]]
+name = "RHHeight"
+globs = ["RHHeight.+"]
+
+[[lean_lib]]
+name = "RHHeight100"
+globs = ["RHHeight100.+"]
+
+[[lean_lib]]
+name = "RSBounds"
+globs = ["RSBounds.+"]
+
+[[lean_lib]]
+name = "Target2"
+globs = ["Target2.+"]
+
+[[lean_lib]]
+name = "TenProgress"
+globs = ["TenProgress.+"]
+
+[[lean_lib]]
+name = "TernaryGoldbach"
+globs = ["TernaryGoldbach.+"]
+
+[[lean_lib]]
+name = "Vendor"
+globs = ["Vendor.+"]
+
+[[lean_lib]]
+name = "Zeta"
+globs = ["Zeta.+"]
+
+[[lean_lib]]
+name = "Zeta23"
+globs = ["Zeta23.+"]
+
+[[lean_lib]]
+name = "ZetaLean"
+globs = ["ZetaLean.+"]
